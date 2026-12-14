@@ -1,0 +1,11 @@
+ref_article;designation;poids;unite;vehicule;CA_EUR
+ vkba 7788 ;Moyeu camion;11500;g;Camion;1200
+ vkba 1001 ;Roulement conique;1800;g;Remorque;6900
+ vkba 1002 ;Roulement conique;1900;g;Remorque;3200
+ vkba 2200 ;Moyeu camion;12300;g;Bus;900
+ vkba 2201 ;Moyeu camion;12100;g;Bus;1600
+ vkba 3300 ;Kit roulement;3400;g;Camion;6000
+ vkba 4400 ;Joint;300;g;Camion;5800
+ vkba 5500 ;Kit roulement;5000;g;Remorque;1300
+ vkba 6600 ;Roulement conique;2600;g;Bus;3500
+ vkba 7700 ;Joint;200;g;Remorque;1600

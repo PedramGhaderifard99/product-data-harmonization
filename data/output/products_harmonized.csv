@@ -1,0 +1,29 @@
+region,country,article_no,article_no_original,product_group,description_original,vehicle,weight_kg,weight_missing,duplicate_in_country,revenue_eur
+Europe,DE,VKBA 5377,VKBA-5377,Wheel bearing kit,Radlagersatz,Truck,4.2,No,Yes,4600.0
+Europe,DE,VKBA 3456,VKBA-3456,Wheel bearing kit,Radlagersatz,Truck,2.1,No,No,2400.0
+Europe,DE,VKBA 7788,VKBA-7788,Truck hub unit,Truck Hub Unit,Truck,11.5,No,No,5500.0
+Europe,DE,VKBA 1001,VKBA-1001,Tapered roller bearing,Kegelrollenlager,Trailer,1.8,No,No,8800.0
+Europe,DE,VKBA 1002,VKBA-1002,Tapered roller bearing,Kegelrollenlager,Trailer,,Yes,No,1100.0
+Europe,DE,VKBA 2200,VKBA-2200,Truck hub unit,Truck Hub Unit,Bus,12.3,No,No,1400.0
+Europe,DE,VKBA 2201,VKBA-2201,Truck hub unit,Truck Hub Unit,Bus,12.1,No,No,7300.0
+Europe,DE,VKBA 3300,VKBA-3300,Wheel bearing kit,Radlagersatz,Truck,3.4,No,No,1700.0
+Europe,DE,VKBA 4400,VKBA-4400,Seal,Dichtring,Truck,0.3,No,No,5100.0
+Europe,DE,VKBA 5500,VKBA-5500,Wheel bearing kit,Radlagersatz,Trailer,5.0,No,No,7900.0
+Europe,DE,VKBA 5377,VKBA-5377,Wheel bearing kit,Radlagersatz,Truck,4.2,No,Yes,3100.0
+Europe,FR,VKBA 7788, vkba 7788 ,Truck hub unit,Moyeu camion,Truck,11.5,No,No,1200.0
+Europe,FR,VKBA 1001, vkba 1001 ,Tapered roller bearing,Roulement conique,Trailer,1.8,No,No,6900.0
+Europe,FR,VKBA 1002, vkba 1002 ,Tapered roller bearing,Roulement conique,Trailer,1.9,No,No,3200.0
+Europe,FR,VKBA 2200, vkba 2200 ,Truck hub unit,Moyeu camion,Bus,12.3,No,No,900.0
+Europe,FR,VKBA 2201, vkba 2201 ,Truck hub unit,Moyeu camion,Bus,12.1,No,No,1600.0
+Europe,FR,VKBA 3300, vkba 3300 ,Wheel bearing kit,Kit roulement,Truck,3.4,No,No,6000.0
+Europe,FR,VKBA 4400, vkba 4400 ,Seal,Joint,Truck,0.3,No,No,5800.0
+Europe,FR,VKBA 5500, vkba 5500 ,Wheel bearing kit,Kit roulement,Trailer,5.0,No,No,1300.0
+Europe,FR,VKBA 6600, vkba 6600 ,Tapered roller bearing,Roulement conique,Bus,2.6,No,No,3500.0
+Europe,FR,VKBA 7700, vkba 7700 ,Seal,Joint,Trailer,0.2,No,No,1600.0
+North America,US,VKBA 5377,VKBA5377,Wheel bearing kit,Wheel bearing kit,Truck,4.2,No,No,7590.0
+North America,US,VKBA 3456,VKBA3456,Wheel bearing kit,Wheel bearing kit,Truck,2.1,No,No,5971.0
+North America,US,VKBA 2200,VKBA2200,Truck hub unit,Truck hub unit,Bus,12.3,No,No,1214.0
+North America,US,VKBA 2201,VKBA2201,Truck hub unit,Truck hub unit,Bus,,Yes,No,7792.0
+North America,US,VKBA 3300,VKBA3300,Wheel bearing kit,Wheel bearing kit,Truck,3.4,No,No,2024.0
+North America,US,VKBA 4400,VKBA4400,Seal,Seal,Truck,0.3,No,No,3340.0
+North America,US,VKBA 7700,VKBA7700,Seal,Seal,Trailer,0.2,No,No,8602.0

@@ -1,0 +1,8 @@
+part_no,description,weight,unit,vehicle,revenue_usd
+VKBA5377,Wheel bearing kit,9.26,lb,Truck,8250
+VKBA3456,Wheel bearing kit,4.63,lb,Truck,6490
+VKBA2200,Truck hub unit,27.12,lb,Bus,1320
+VKBA2201,Truck hub unit,,lb,Bus,8470
+VKBA3300,Wheel bearing kit,7.5,lb,Truck,2200
+VKBA4400,Seal,0.66,lb,Truck,3630
+VKBA7700,Seal,0.44,lb,Trailer,9350
